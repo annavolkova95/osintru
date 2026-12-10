@@ -26,7 +26,7 @@ cd osinru
 
 2. Запустите скрипт:
 ```bash
-python3 osint_investigator.py
+python3 main.py
 ```
 
 ## 📞 Использование
@@ -57,7 +57,7 @@ python3 osint_investigator.py
 
 ## 📁 Файлы
 
-- `osint_investigator.py` - основной скрипт инструмента
+- `main.py` - основной скрипт инструмента
 - `README.md` - описание проекта (вы читаете его сейчас)
 
 ## 🔒 Безопасность
