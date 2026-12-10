@@ -68,4 +68,4 @@ python3 osint_investigator.py
 
 Если у вас возникнут вопросы по использованию инструмента, вы можете:
 - Открыть issue в репозитории GitHub
-- Связаться с автором через Telegram: @annavolkova95 
+- Связаться с автором через : annavolkova9500@gmail.com
